@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sabsnoor24-ai.github.io/bloom.github.io/sitemap.xml
